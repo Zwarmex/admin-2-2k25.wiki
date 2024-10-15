@@ -10,12 +10,29 @@ Pour se connecter il a fallu utilisé le login root et Linux PAM comme Realm. Le
 
 Nous avons ensuite créé les deux Linux Bridges.
 
-Nous avons créé un volume ZFS et appliqué un RAID1 sur les deux disques disponibles.
+![Capture d’écran 2024-10-15 103530](https://github.com/user-attachments/assets/6ff82e7d-9591-4e46-9c77-52cf08f3fc4d)
 
-Nous avons téléchargé Debian comme indiqué dans les consignes.
+Nous avons créé un volume ZFS et appliqué un RAID1 (MIRROR) sur les deux disques disponibles.
+
+![Capture d’écran 2024-10-15 103608](https://github.com/user-attachments/assets/ed905c11-0a34-44c9-8739-32f5b28ac9d7)
+
+Nous avons téléchargé Debian comme indiqué dans les consignes. 
+
+![Capture d’écran 2024-10-15 103633](https://github.com/user-attachments/assets/611c6b3b-2900-46e3-a4a6-e8985b1f8bd1)
 
 Nous avons créé 3 machines virtuelles.
 
-- deb1 : 192.168.1.2
-- deb2 : 192.168.2.2
-- deb3 : 192.168.1.1 & 192.168.2.1 (Ajouter une interface manuellement après la création de la VM)
+- deb1 : 192.168.1.2 (VMBR1)
+- deb2 : 192.168.2.2 (VMBR2)
+- deb3 : 192.168.1.1 (VMBR1) & 192.168.2.1 (VMBR2) (Ajouter une interface manuellement après la création de la VM)
+
+![Capture d’écran 2024-10-15 103703](https://github.com/user-attachments/assets/ac7a58b2-f6f0-402e-9eb4-99e36e65ce78)
+![Capture d’écran 2024-10-15 103720](https://github.com/user-attachments/assets/894e7d20-33c2-44a0-bfcf-265289b5438a)
+![Capture d’écran 2024-10-15 103755](https://github.com/user-attachments/assets/1b3eecee-adf6-4645-bd77-a44c70e19c01)
+![Capture d’écran 2024-10-15 103813](https://github.com/user-attachments/assets/495d669e-555a-41d2-84ff-0cd597d8316b)
+![Capture d’écran 2024-10-15 103831](https://github.com/user-attachments/assets/4c2dcb6d-efa9-421b-91f8-8b2ad476f603)
+
+Sauf que pour deb 3, nous devons nous rendre dans l'onglet hardware afin d'ajouter une autre interface réseau (VMBR2)
+
+![Capture d’écran 2024-10-15 103853](https://github.com/user-attachments/assets/e64fbca6-bc26-4d59-aaef-18a1acbecf81)
+![Capture d’écran 2024-10-15 103906](https://github.com/user-attachments/assets/284e827d-5c49-4536-97fc-8e405e64fe84)
