@@ -15,3 +15,7 @@ Nous avons créé un volume ZFS et appliqué un RAID1 sur les deux disques dispo
 Nous avons téléchargé Debian comme indiqué dans les consignes.
 
 Nous avons créé 3 machines virtuelles.
+
+deb1 : 192.168.1.2
+deb2 : 192.168.2.2
+deb3 : 192.168.1.1 & 192.168.2.1
