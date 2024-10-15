@@ -22,8 +22,8 @@ Nous avons téléchargé Debian comme indiqué dans les consignes.
 
 Nous avons créé 3 machines virtuelles.
 
-- deb1 : 192.168.1.2 (VMBR1)
-- deb2 : 192.168.2.2 (VMBR2)
+- deb1 : 192.168.1.2 (VMBR1) Default Gateway : 192.168.1.1
+- deb2 : 192.168.2.2 (VMBR2) Default Gateway : 192.168.2.1
 - deb3 : 192.168.1.1 (VMBR1) & 192.168.2.1 (VMBR2) (Ajouter une interface manuellement après la création de la VM)
 
 ![Capture d’écran 2024-10-15 103703](https://github.com/user-attachments/assets/ac7a58b2-f6f0-402e-9eb4-99e36e65ce78)
