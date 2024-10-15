@@ -36,3 +36,23 @@ Sauf que pour deb 3, nous devons nous rendre dans l'onglet hardware afin d'ajout
 
 ![Capture d’écran 2024-10-15 103853](https://github.com/user-attachments/assets/e64fbca6-bc26-4d59-aaef-18a1acbecf81)
 ![Capture d’écran 2024-10-15 103906](https://github.com/user-attachments/assets/284e827d-5c49-4536-97fc-8e405e64fe84)
+
+Afin que deb1 et deb2 puissent communiquer entre eux, nous devons effectuer quelques changements sur deb3 (qui se trouve dans les 2 réseaux).
+
+1. Il faut aller configurer la deuxieme interface (ens19)
+
+![Capture d’écran 2024-10-15 111151](https://github.com/user-attachments/assets/415c2607-9b64-43b6-b358-ea2ed7a383a9)
+
+2. Autoriser l'ip forwarding pour que la machine puisse translater les paquets d'un réseau à un autre
+
+![Capture d’écran 2024-10-15 111324](https://github.com/user-attachments/assets/a302bea6-6245-477c-9128-8491b82a5829)
+
+Une fois ces deux choses faites, il faut redémarrer la VM afin que les changements s'actualisent.
+
+Ping de deb2 vers deb1 : 
+
+![Capture d’écran 2024-10-15 111848](https://github.com/user-attachments/assets/abfd2a3e-9b1c-4c99-9008-6403d973325a)
+
+Ping de deb1 vers deb2 :
+
+![Capture d’écran 2024-10-15 111921](https://github.com/user-attachments/assets/fe00d6f7-ef55-4000-9027-7ac55286fc77)
