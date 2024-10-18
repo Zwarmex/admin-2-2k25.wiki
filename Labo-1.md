@@ -47,7 +47,9 @@ Sauf que pour deb 3, nous devons nous rendre dans l'onglet hardware afin d'ajout
 ![Capture d’écran 2024-10-15 103853](https://github.com/user-attachments/assets/e64fbca6-bc26-4d59-aaef-18a1acbecf81)
 ![Capture d’écran 2024-10-15 103906](https://github.com/user-attachments/assets/284e827d-5c49-4536-97fc-8e405e64fe84)
 
-## Etablissement connection entre les trois machines
+N.B. Nous avons rencontrer un problème lors de l'installation de système d'exploitation sur les vms. Nous vous conseillons d'installer GRUB lorsqu'il vous le demande car sans ça, la machine nous disait `loading from disk` indéfiniment.
+
+## Etablissement connexion entre les trois machines
 
 Afin que deb1 et deb2 puissent communiquer entre eux, nous devons effectuer quelques changements sur deb3 (qui se trouve dans les 2 réseaux).
 
