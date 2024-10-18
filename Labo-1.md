@@ -56,3 +56,26 @@ Ping de deb2 vers deb1 :
 Ping de deb1 vers deb2 :
 
 ![Capture d’écran 2024-10-15 111921](https://github.com/user-attachments/assets/fe00d6f7-ef55-4000-9027-7ac55286fc77)
+
+Pour que les machines aient accès à internet, nous allons nous serveur de DEB3. Pour ce faire, nous allons rajouter une troisième interface réseau connectée directement à VMBR0.
+
+![Capture d’écran 2024-10-15 120101](https://github.com/user-attachments/assets/19fc0c16-7d84-4697-a584-853e4117c219)
+
+Nous allons configurer son ip comme suit :
+
+![Capture d’écran 2024-10-15 121826](https://github.com/user-attachments/assets/04573b1a-3016-41f2-aa8d-1257863e253e)
+
+Ce qui va permettre à la machine deb3 de pouvoir ping internet.
+
+![Capture d’écran 2024-10-15 122441](https://github.com/user-attachments/assets/e87cfd22-0a6b-462b-8bbf-ef307b748a3e)
+
+
+Maintenant, nous devons faire en sorte que deb1 et deb2 puisse accéder à internet. Pour ce faire nous allons configurer la NAT sur deb3. Cette machine jouera le rôle de routeur : 
+
+
+
+
+
+
+
+
