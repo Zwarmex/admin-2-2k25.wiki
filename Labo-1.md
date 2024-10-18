@@ -73,9 +73,49 @@ Ce qui va permettre à la machine deb3 de pouvoir ping internet.
 Maintenant, nous devons faire en sorte que deb1 et deb2 puisse accéder à internet. Pour ce faire nous allons configurer la NAT sur deb3. Cette machine jouera le rôle de routeur : 
 
 
+Pour cela nous devons installer iptables, sauf que lorsqu'on essaye `apt install iptables` on reçoit une erreur disant qu'il ne peut pas localiser le package. En faisant des recherches sur internet on a vu qu'il fallait aller changer les liens dans `/etc/apt/source.list`.
+
+
+<img width="1440" alt="Screenshot 2024-10-18 at 14 58 26" src="https://github.com/user-attachments/assets/b8771033-af1b-4a92-85ea-a2de805eb485">
+
+Lorsqu'on essaye de faire un `apt update` il nous dit qu'il ne peut pas joindre les ressources, on a donc ajouter un serveur dns dans `/etc/resolv.conf`
+
+<img width="1440" alt="Screenshot 2024-10-18 at 14 51 47" src="https://github.com/user-attachments/assets/7e46ec2a-63a6-48dc-8ea9-ebba0bf98a7b">
+
+On peut tester cela en faisant un ping vers google.com :
+
+<img width="1438" alt="Screenshot 2024-10-18 at 14 52 22" src="https://github.com/user-attachments/assets/6e080e6c-e37a-4cb1-b15d-eaf519cdae74">
+
+Donc, maintenant on a du DNS, on va donc essayer d'installer iptables `apt install iptables`
+
+<img width="1440" alt="Screenshot 2024-10-18 at 15 02 38" src="https://github.com/user-attachments/assets/277a4b4d-b299-4360-954f-37fd5e932b30">
+
+Ce qui fonctionne !!
+
+Donc on va paramétrer la NAT en faisant ces commandes [1] : 
+
+- `iptables -t nat -A POSTROUTING -o ens20 -j MASQUERADE` # ens20 correspond à l'interface d'où les paquets vont sortir
+- `iptables-save > /etc/iptables-rules.save` # Cela va permettre de sauvegarder notre configuration
+
+Il nous reste plus qu'à faire en sorte qu'à chaque démarrage notre config soit présente on va donc rajouter cette ligne `post-up iptables-restore < /etc/iptables-rules.save` dans `/etc/network/interfaces`
+
+
+Maintenant, testons : 
+
+Ping de deb1 vers internet : 
+
+<img width="1440" alt="Screenshot 2024-10-18 at 15 03 25" src="https://github.com/user-attachments/assets/0e492c6b-37fc-43f0-83be-b207767f2d1c">
+
+
+Ping de deb2 vers internet : 
+
+<img width="1440" alt="Screenshot 2024-10-18 at 15 13 38" src="https://github.com/user-attachments/assets/615f66b7-bbbe-4398-a1f2-a0d17e7a7ef6">
 
 
 
+**Ressources utilisées**
+
+[1] Consulté le 18-oct-24, https://neptunet.fr/trick-debian-nat/ 
 
 
 
