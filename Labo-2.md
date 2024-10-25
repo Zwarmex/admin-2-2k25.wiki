@@ -8,7 +8,7 @@ net1 | BC:24:11:A4:10:C5 | enp6s19 | mig
 net2 | BC:24:11:8E:D7:A1 | enp6s20 | san
 net3 | BC:24:11:E4:32:A4 | enp6s21 | lan
 
-##RESEAU HYP 332
+## RESEAU HYP 332
 Interfaces | MAC add | nom linux (cli) | bridge linux
 -- | -- | -- | --
 net0 | BC:24:11:D3:08:98 | enp6s18 | mgmt
