@@ -1,20 +1,27 @@
 # Informations globales
 
-## RESEAU HYP 331
+<details>
+<summary>RESEAU HYP 331</summary>
+
 Interfaces | MAC add | nom linux (cli) | bridge linux
 -- | -- | -- | --
 net0 | BC:24:11:2E:0C:C5 | enp6s18 | mgmt
 net1 | BC:24:11:A4:10:C5 | enp6s19 | mig
 net2 | BC:24:11:8E:D7:A1 | enp6s20 | san
 net3 | BC:24:11:E4:32:A4 | enp6s21 | lan
+</details>
 
-## RESEAU HYP 332
+<details>
+<summary>RESEAU HYP 332</summary>
+
 Interfaces | MAC add | nom linux (cli) | bridge linux
 -- | -- | -- | --
 net0 | BC:24:11:D3:08:98 | enp6s18 | mgmt
 net1 | BC:24:11:D9:63:E2 | enp6s19 | mig
 net2 | BC:24:11:69:69:D2 | enp6s20 | san
 net3 | BC:24:11:90:8E:DF | enp6s21 | lan
+
+</details>
 
 # Avant de commencer...
 
