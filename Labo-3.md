@@ -246,7 +246,7 @@ Scopes des Security Groups :
 -   **Global** : Regroupe des utilisateurs d’un domaine, pour permissions au sein de la forêt.
 -   **Universal** : Peut inclure utilisateurs/groupes de toute la forêt, utilisé dans les environnements multi-domaines.
 
-Bibliographie :
+## Bibliographie :
 
 -   [1] "Active Directory FSMO roles in Windows", 2 rédacteurs, 02/19/2024, https://learn.microsoft.com/en-us/troubleshoot/windows-server/active-directory/fsmo-roles, consulté le 13 novembre 2024 à 15h06
 
