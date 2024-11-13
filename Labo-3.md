@@ -43,7 +43,7 @@ Et ensuite, vous pouvez mettre votre VM dans le vlan que vous souhaitez en metta
 On va maintenant pouvoir boot notre VM. Au moment de choisir le disque dur, vous verrez qu'il n'y a rien. Vous devez donc cliquer sur `load drivers`. Vous allez ensuite sélectionner l'avant dernier `D:\amd64\w10\vioscsi.inf`.
 
 Nous allons configurer notre pfsense afin d'avoir accès à internet, de créer et gérer les vlans, etc.
-Pour suivre la configuration, ça se passe [ici](google.com).
+Pour suivre la configuration, ça se passe [ici](https://github.com/Zwarmex/admin-2-2k25/wiki/PFSense).
 
 Si vous avez des problèmes réseau, que votr epc ne trouve pas l'adaptateur réseau, vous devez allez installer les drivers VirtIO. Pour ce faire, vous allez vous rendre dans l'explorateur de fichier puis sur le cd VirtIO et vous allez tout en bas et vous double-cliquez sur virt-win-gt-{votre architecture (x64 ou x86)}. Vous allez maintenant pouvoir voir votre adaptateurs réseaux.
 
@@ -127,7 +127,7 @@ Pour cela il faut faire cliquer sur votre nom de domaine ici `group33.lab` puis 
 
 ![Screenshot 2024-11-12 at 21 44 34](https://github.com/user-attachments/assets/07a0a316-adc5-4b00-b2bb-63a317693d03)
 
-On va maintenant créer des users. Pour ça, cliquer sur le dossier utilisateur puis sur l'icon de la personne avec l'atérisque orange. Puis compléter les informations demandées.
+On va maintenant créer des users. Pour ça, cliquer sur le dossier utilisateur puis sur l'icone de la personne avec l'astérisque orange. Puis compléter les informations demandées.
 
 ![Screenshot 2024-11-12 at 21 45 34](https://github.com/user-attachments/assets/4344844c-09f7-4ba8-a629-eae758aa4556)
 
