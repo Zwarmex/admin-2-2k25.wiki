@@ -1,5 +1,3 @@
-# Labo 3
-
 ## Prérequis
 
 L'iso du windows serveur : [cliquer ici](https://go.microsoft.com/fwlink/p/?LinkID=2195280&clcid=0x409&culture=en-us&country=US)
@@ -221,3 +219,37 @@ Vous devriez avoir quelque chose qui ressemble plus ou moins à ceci :
 ![Screenshot 2024-11-13 at 14 19 36](https://github.com/user-attachments/assets/8acf3645-f094-42f9-88ce-7d5efd0b995c)
 
 Maintenant afin que les GPO se mettent à jour vous allez vous rendre sur votre poste client et envoyer dans l'invite de commande `gpupdate /force`
+
+## Questions
+
+Questions
+
+1. A quoi correspond l’acronyme “fsmo” dans le cadre de ce cours ? Expliquez brièvement le concept associé. [1]
+
+**FSMO** (Flexible Single Master Operation) désigne des rôles spéciaux dans Active Directory, répartis en cinq rôles pour éviter les conflits de données. Ces rôles sont :
+
+**Forêt** : _Schema Master, Domain Naming Master_
+**Domaine** : _RID Master, PDC Emulator, Infrastructure Master_
+
+2. Qu’est-ce qu’une GPO? A quoi ça sert? [2]
+
+Une **GPO** (Group Policy Object) est un ensemble de configurations permettant de gérer et de contrôler les environnements utilisateurs et ordinateurs. Elles permettent, par exemple, de définir des politiques de sécurité, de configurer des paramètres système et de déployer des logiciels.
+
+3. Dans les User Groups, quelle est la différence entre un Security Group et un Distribution Group? Quels sont les scopes possible d’un Security Group et à quoi correspond chaque scope? [3]
+
+-   **Security Group** : Utilisé pour gérer les accès aux ressources réseau.
+-   **Distribution Group** : Utilisé pour créer des listes de diffusion par e-mail (ne gère pas les accès).
+
+Scopes des Security Groups :
+
+-   **Domain Local** : Permissions pour les ressources locales au domaine.
+-   **Global** : Regroupe des utilisateurs d’un domaine, pour permissions au sein de la forêt.
+-   **Universal** : Peut inclure utilisateurs/groupes de toute la forêt, utilisé dans les environnements multi-domaines.
+
+Bibliographie :
+
+-   [1] "Active Directory FSMO roles in Windows", 2 rédacteurs, 02/19/2024, https://learn.microsoft.com/en-us/troubleshoot/windows-server/active-directory/fsmo-roles, consulté le 13 novembre 2024 à 15h06
+
+-   [2] "Group Policy Objects", X, 05/31/2018, https://learn.microsoft.com/en-us/previous-versions/windows/desktop/policy/group-policy-objects, consulté le 13 novembre 2024 à 15h20
+
+-   [3] "Active Directory security groups", 8 rédacteurs, 09/08/2023 https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-groups, consulté le 13 novembre 2024 à 15h39
