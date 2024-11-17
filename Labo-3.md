@@ -233,6 +233,35 @@ Pour créer un pool DHCP, vous devez vous rendre dans la console DHCP. Puis vous
 <img width="969" alt="Screenshot 2024-11-17 at 11 28 36" src="https://github.com/user-attachments/assets/623cf308-8e7a-4e27-8ae9-a3f19a456d9e">
 <img width="971" alt="Screenshot 2024-11-17 at 11 28 51" src="https://github.com/user-attachments/assets/9ed8b5a1-1c47-4653-88e4-5ef4e96f3668">
 
+### Vérification
+
+Pour vérifier, nous allons essayer d'obtenir une ip via DHCP sur une machine debian basique.
+
+1) Ajouter la vm dans le bon tag vlan (331)
+
+<img width="1410" alt="Screenshot 2024-11-17 at 11 52 37" src="https://github.com/user-attachments/assets/5b3c76e0-c604-43e3-bccc-7f3354db9efb">
+
+2) Mettre sa configuration d'interface en dhcp `/etc/network/interface`
+
+<img width="826" alt="Screenshot 2024-11-17 at 11 51 57" src="https://github.com/user-attachments/assets/99a6ff7d-edff-47a9-a60e-504fe95a7c8c">
+
+3) Configurer le dhcp relay car l'AD DC et le pool vlan 331 ne sont pas dans le même vlan `Service > DHCP relay`
+
+<img width="1173" alt="Screenshot 2024-11-17 at 11 52 20" src="https://github.com/user-attachments/assets/578e184b-defa-40cc-a8a9-ef541e9e3d0c">
+
+4) Demander une adresse ip soit en faisant 
+
+```bash
+dhclient -r
+dhclient
+```
+
+Soit en faisant `dhclient -v eth0` -v pour verbose et eth0 par votre interface réseau
+
+<img width="969" alt="Screenshot 2024-11-17 at 11 51 37" src="https://github.com/user-attachments/assets/222bce9d-638f-46e4-9d4d-2900bcc33e60">
+
+
+
 ## Questions
 
 Questions
