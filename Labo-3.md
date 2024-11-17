@@ -233,7 +233,7 @@ Pour créer un pool DHCP, vous devez vous rendre dans la console DHCP. Puis vous
 <img width="969" alt="Screenshot 2024-11-17 at 11 28 36" src="https://github.com/user-attachments/assets/623cf308-8e7a-4e27-8ae9-a3f19a456d9e">
 <img width="971" alt="Screenshot 2024-11-17 at 11 28 51" src="https://github.com/user-attachments/assets/9ed8b5a1-1c47-4653-88e4-5ef4e96f3668">
 
-### Vérification
+### Vérification à l'aide de debian
 
 Pour vérifier, nous allons essayer d'obtenir une ip via DHCP sur une machine debian basique.
 
