@@ -220,6 +220,19 @@ Vous devriez avoir quelque chose qui ressemble plus ou moins à ceci :
 
 Maintenant afin que les GPO se mettent à jour vous allez vous rendre sur votre poste client et envoyer dans l'invite de commande `gpupdate /force`
 
+## DHCP POOL
+
+Pour créer un pool DHCP, vous devez vous rendre dans la console DHCP. Puis vous cliquez sur IPv4, puis la petite icone avec l'écran, des barres et du vert dans l'action menu comme sur la première photo. Puis vous compléter la suite du setup wizzard comme sur les photos en dessous. 
+
+<img width="974" alt="Screenshot 2024-11-17 at 11 27 51" src="https://github.com/user-attachments/assets/594e6e2a-ae59-47db-9ff9-e177898493b8">
+<img width="968" alt="Screenshot 2024-11-17 at 11 27 58" src="https://github.com/user-attachments/assets/c778d1b5-0659-47ab-be94-ca82cd2aa2f8">
+<img width="964" alt="Screenshot 2024-11-17 at 11 28 04" src="https://github.com/user-attachments/assets/1d8f6231-23d5-4adf-bf23-ea4b22448d4f">
+<img width="965" alt="Screenshot 2024-11-17 at 11 28 14" src="https://github.com/user-attachments/assets/4d24eb65-ea5b-47d0-99be-f2f53ca5b4a7">
+<img width="965" alt="Screenshot 2024-11-17 at 11 28 22" src="https://github.com/user-attachments/assets/62953df1-1b61-4ebe-b318-8979f9d38c4c">
+<img width="968" alt="Screenshot 2024-11-17 at 11 28 29" src="https://github.com/user-attachments/assets/8545d05a-a8d1-4e4f-affc-d983c97679c6">
+<img width="969" alt="Screenshot 2024-11-17 at 11 28 36" src="https://github.com/user-attachments/assets/623cf308-8e7a-4e27-8ae9-a3f19a456d9e">
+<img width="971" alt="Screenshot 2024-11-17 at 11 28 51" src="https://github.com/user-attachments/assets/9ed8b5a1-1c47-4653-88e4-5ef4e96f3668">
+
 ## Questions
 
 Questions
