@@ -1,1 +1,1 @@
-Ecrit par Samuel Lambert & Julien Pollart
+Ecrit par Samuel Lambert & Julien Pollart & Martin Hayot
